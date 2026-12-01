@@ -1,30 +1,20 @@
-
-
-\<!--
-&#x20; GitHub Profile README
-&#x20; Profile: Jay
-&#x20; Role: Full Stack Developer
-\-->
-
-\<div align="center">
-
 # Hey, I'm Jay 👋
 
-### Full Stack Developer | E-commerce Developer | Tech Enthusiast
+### 💻 Full Stack Developer | Shopify Developer | E-commerce Developer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Modern+Web+Experiences;Shopify+%26+Zoho+Commerce+Developer;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Developer;Building+Modern+Web+Experiences;Shopify+%26+Zoho+Commerce+Developer;Always+Learning+New+Technologies)" alt="Typing SVG" />
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Modern+Web+Experiences;Shopify+%26+Zoho+Commerce+Developer;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Developer;Building+Modern+Web+Experiences;Shopify+%26+Zoho+Commerce+Developer;Always+Learning+New+Technologies)" alt="Typing SVG" /> \</p>
 
-\<br/>
+\<p align="center">   \<b>Turning ideas into scalable, functional, and beautiful digital experiences.\</b> \</p>
 
-**Turning ideas into scalable, functional, and beautiful digital experiences.**
-
-\<br/>
-
-
-\
-
-
-\</div>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Jay](https://github.com/Jay)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/Jay?style=for-the-badge&logo=github&color=181717](https://img.shields.io/github/followers/Jay?style=for-the-badge\&logo=github\&color=181717)" alt="Followers" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Jay?tab=repositories](https://github.com/Jay?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/github/stars/Jay?style=for-the-badge&logo=github&color=yellow](https://img.shields.io/github/stars/Jay?style=for-the-badge\&logo=github\&color=yellow)" alt="Stars" />
+&#x20; \</a>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Jay&style=for-the-badge&color=00bcd4](https://komarev.com/ghpvc/?username=Jay\&style=for-the-badge\&color=00bcd4)" alt="Profile Views" />
+\</p>
 
 ---
 
@@ -38,7 +28,7 @@ I work across frontend, backend, e-commerce platforms, and development infrastru
 - 🛍️ Working with Shopify, Liquid, and Zoho Commerce.
 - 🎨 Building responsive interfaces with Tailwind CSS and Bootstrap.
 - ⚙️ Exploring backend development with Node.js and Express.js.
-- 🐧 Comfortable working with Linux and networking fundamentals.
+- 🐧 Working with Linux and networking fundamentals.
 - 🔧 Exploring Docker, GitHub Actions, and CI/CD workflows.
 - 📚 Always learning, building, and improving.
 
@@ -49,24 +39,35 @@ I work across frontend, backend, e-commerce platforms, and development infrastru
 ### 🌐 Frontend Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap)" alt="Frontend Skills" />
 \</p>
 
 ### ⚙️ Backend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Backend Skills" />
+\</p>
 
 ### 🛒 E-commerce Development
 
-\<p> \<img src="[https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge\&logo=shopify\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Liquid-67B8DE?style=for-the-badge&logo=shopify&logoColor=white](https://img.shields.io/badge/Liquid-67B8DE?style=for-the-badge\&logo=shopify\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Zoho%20Commerce-E42527?style=for-the-badge&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho%20Commerce-E42527?style=for-the-badge\&logo=zoho\&logoColor=white)" /> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge\&logo=shopify\&logoColor=white)" alt="Shopify" />
+&#x20; \<img src="[https://img.shields.io/badge/Liquid-67B8DE?style=for-the-badge&logo=shopify&logoColor=white](https://img.shields.io/badge/Liquid-67B8DE?style=for-the-badge\&logo=shopify\&logoColor=white)" alt="Liquid" />
+&#x20; \<img src="[https://img.shields.io/badge/Zoho%20Commerce-E42527?style=for-the-badge&logo=zoho&logoColor=white](https://img.shields.io/badge/Zoho%20Commerce-E42527?style=for-the-badge\&logo=zoho\&logoColor=white)" alt="Zoho Commerce" />
+\</p>
 
 ### 🔧 DevOps & Development Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,bash](https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,bash)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,bash](https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,bash)" alt="Development Tools" />
+\</p>
 
 ### 🌐 Other Skills
 
-\<p> \<img src="[https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge\&logo=cisco\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" /> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Networking" />
+&#x20; \<img src="[https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" alt="CI/CD" />
+\</p>
 
 ---
 
@@ -74,37 +75,53 @@ I work across frontend, backend, e-commerce platforms, and development infrastru
 
 Here are some projects I'm working on and showcasing.
 
-\<table> \<tr> \<td width="50%"> \<h3 align="center">🛍️ E-commerce Development\</h3> \<div align="center"> \<p>Custom e-commerce experiences, Shopify themes, Liquid customization, and storefront development.\</p> \<a href="[https://github.com/Jay](https://github.com/Jay)">View Projects →\</a> \</div> \</td> \<td width="50%"> \<h3 align="center">💻 Full Stack Applications\</h3> \<div align="center"> \<p>Modern web applications using React.js, Node.js, Express.js, and JavaScript.\</p> \<a href="[https://github.com/Jay](https://github.com/Jay)">View Projects →\</a> \</div> \</td> \</tr> \<tr> \<td width="50%"> \<h3 align="center">🎨 Frontend Projects\</h3> \<div align="center"> \<p>Responsive UI, modern layouts, reusable components, and interactive web experiences.\</p> \<a href="[https://github.com/Jay](https://github.com/Jay)">View Projects →\</a> \</div> \</td> \<td width="50%"> \<h3 align="center">⚙️ DevOps & Automation\</h3> \<div align="center"> \<p>Docker, GitHub Actions, automation workflows, and CI/CD experiments.\</p> \<a href="[https://github.com/Jay](https://github.com/Jay)">View Projects →\</a> \</div> \</td> \</tr> \</table>
-
-> Replace these project categories with your actual project names, descriptions, and repository links.
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="50%">
+&#x20;     \<h3 align="center">🛍️ E-commerce Development\</h3>
+&#x20;     \<p align="center">Custom e-commerce experiences, Shopify themes, Liquid customization, and storefront development.\</p>
+&#x20;     \<p align="center">\<a href="[https://github.com/Jay?tab=repositories](https://github.com/Jay?tab=repositories)">View Projects →\</a>\</p>
+&#x20;   \</td>
+&#x20;   \<td width="50%">
+&#x20;     \<h3 align="center">💻 Full Stack Applications\</h3>
+&#x20;     \<p align="center">Modern web applications using React.js, Node.js, Express.js, and JavaScript.\</p>
+&#x20;     \<p align="center">\<a href="[https://github.com/Jay?tab=repositories](https://github.com/Jay?tab=repositories)">View Projects →\</a>\</p>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%">
+&#x20;     \<h3 align="center">🎨 Frontend Projects\</h3>
+&#x20;     \<p align="center">Responsive UI, modern layouts, reusable components, and interactive web experiences.\</p>
+&#x20;     \<p align="center">\<a href="[https://github.com/Jay?tab=repositories](https://github.com/Jay?tab=repositories)">View Projects →\</a>\</p>
+&#x20;   \</td>
+&#x20;   \<td width="50%">
+&#x20;     \<h3 align="center">⚙️ DevOps & Automation\</h3>
+&#x20;     \<p align="center">Docker, GitHub Actions, automation workflows, and CI/CD experiments.\</p>
+&#x20;     \<p align="center">\<a href="[https://github.com/Jay?tab=repositories](https://github.com/Jay?tab=repositories)">View Projects →\</a>\</p>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Jay&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Jay\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Jay&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Jay\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Jay&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Jay\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Jay&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Jay\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img width="80%" src="[https://streak-stats.demolab.com?user=Jay&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Jay\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+\<p align="center">
+&#x20; \<img width="80%" src="[https://streak-stats.demolab.com?user=Jay&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Jay\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
 
 ---
 
 ## 🐍 Contribution Activity
 
-\<div align="center">
-
-\<!-- To enable the contribution snake, configure the GitHub Actions workflow:      [https://github.com/Platane/snk](https://github.com/Platane/snk) -->
-
-\<img src="[https://raw.githubusercontent.com/Jay/Jay/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Jay/Jay/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
-
-\</div>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Jay/Jay/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Jay/Jay/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+\</p>
 
 ---
 
@@ -122,18 +139,22 @@ Here are some projects I'm working on and showcasing.
 
 I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
-\<div align="center">
+\<p align="center">
+&#x20; \<a href="[https://github.com/Jay](https://github.com/Jay)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:YOUR-EMAIL\@example.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+\</p>
 
-\<a href="[https://github.com/Jay](https://github.com/Jay)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+---
 
-\<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<h3 align="center">💡 Code. Create. Innovate. Repeat.\</h3>
 
-\<a href="mailto\:YOUR-EMAIL\@example.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-### 💡 "Code. Create. Innovate. Repeat."
-
-**Thanks for visiting my profile! ⭐**
-
-\</div>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Have a great day!
+\</p>
